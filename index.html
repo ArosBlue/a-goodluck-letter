@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Q&A</title>
+
+        <link rel="stylesheet" href="Practice.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+        
+    </head>
+
+    <body>
+
+        <div id="Password-form">
+            <div id="cat1"></div>
+            <h1 id="head1">Hello!</h1>
+            <img id="img1" src="Img/Assets/Pass-form.png"/>
+            <input type="password" placeholder="Password" id="input">
+            <button id="submit" onclick="checkPassword()">Submit</button>
+            <img id="cloud3" src="Img/Assets/cloud.png"/>
+            <img id="cloud4" src="Img/Assets/cloud.png"/>
+        </div>
+        
+        <div id="second-page" style="display:none;">
+            <img id="mailbox" src="Img/Assets/mail.png"/>
+            <h1 id="head2">Someone left you a message</h1>
+            <img id="mail-button" src="Img/Assets/Button1 open.png" />
+            <div id="cat2"></div>
+        </div>
+        
+        <div id="envelope-page" style="display:none;">
+            <img id="envelope" src="Img/Assets/Envelope.png"/>
+            <img id="open-button" src="Img/Assets/Button1 open.png" />
+        </div>
+
+        <div id="qa-page" style="display:none;">
+            <div id="qa-container">
+                <h1 id="question">
+                    But first of all, Are you ******? 
+                </h1>
+                <br><br><br>
+                <button class="answer-btn" onclick="nextQuestion()">
+                    Yes
+                </button>
+
+                 <button class="answer-btn" onclick="nextQuestion()">
+                     No
+                 </button>
+                 
+            </div>
+            <img id="plane1" src="Img/Assets/paperplane.png"/>
+            <img id="matcha1" src="Img/Assets/matcha.png"/>
+            <img id="cloud5" src="Img/Assets/cloud.png"/>
+            <img id="cloud6" src="Img/Assets/cloud.png"/>
+        </div>
+
+        <div id="letter-page" style="display:none;">
+            <img id="letter" src="Img/Assets/letter2.png">
+            <div id="cat3"></div>
+            <img id="plane2" src="Img/Assets/paperplane.png"/>
+            <img id="matcha2" src="Img/Assets/matcha.png"/>
+            <img id="star2" src="Img/Assets/star.png"/>
+            <img id="star3" src="Img/Assets/star.png"/>
+            <img id="star4" src="Img/Assets/star.png"/>
+            <img id="star5" src="Img/Assets/star.png"/>
+            <img id="pen1" src="Img/Assets/pen.png"/>
+            <img id="cloud1" src="Img/Assets/cloud.png"/>
+            <img id="cloud2" src="Img/Assets/cloud.png"/>
+            <button id="done">Done</button>
+        </div>
+        
+        <div id="thx-page" style="display:none;">
+                <h1 id="thx">You may now Close This page<br>Thank you! <br>you can always come back later!</h1>
+        </div>
+           
+        <script src="Java.js"></script>
+    </body>
+</html>
